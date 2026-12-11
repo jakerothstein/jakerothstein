@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="198" viewBox="0 0 760 198" role="img" aria-label="2,030 contributions in the last year, drawn as an isometric field of columns, one per day">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="198" viewBox="0 0 760 198" role="img" aria-label="2,032 contributions in the last year, drawn as an isometric field of columns, one per day">
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" fill="#59636e">
-<text x="0" y="12" font-size="12">2,030 contributions in the last year</text>
+<text x="0" y="12" font-size="12">2,032 contributions in the last year</text>
 <text x="53.9" y="123.5" font-size="10.5" text-anchor="middle">Jan</text>
 <text x="110.4" y="129.5" font-size="10.5" text-anchor="middle">Feb</text>
 <text x="166.9" y="135.5" font-size="10.5" text-anchor="middle">Mar</text>
@@ -651,5 +651,8 @@
 <path fill="#d1d6da" d="M668.1 109.8L678.0 110.8L678.0 114.4L668.1 113.4Z"><animate attributeName="d" dur="3.90s" calcMode="spline" keyTimes="0;0.744;1" keySplines="0 0 1 1;0.16 1 0.3 1" values="M668.1 113.4L678.0 114.4L678.0 114.4L668.1 113.4Z;M668.1 113.4L678.0 114.4L678.0 114.4L668.1 113.4Z;M668.1 109.8L678.0 110.8L678.0 114.4L668.1 113.4Z"/></path>
 <path fill="#e4e7ea" d="M679.6 104.2L678.0 110.8L678.0 114.4L679.6 107.8Z"><animate attributeName="d" dur="3.90s" calcMode="spline" keyTimes="0;0.744;1" keySplines="0 0 1 1;0.16 1 0.3 1" values="M679.6 107.8L678.0 114.4L678.0 114.4L679.6 107.8Z;M679.6 107.8L678.0 114.4L678.0 114.4L679.6 107.8Z;M679.6 104.2L678.0 110.8L678.0 114.4L679.6 107.8Z"/></path>
 <path fill="#afb8c0" d="M669.7 103.2L679.6 104.2L678.0 110.8L668.1 109.8Z"><animate attributeName="d" dur="3.90s" calcMode="spline" keyTimes="0;0.744;1" keySplines="0 0 1 1;0.16 1 0.3 1" values="M669.7 106.7L679.6 107.8L678.0 114.4L668.1 113.4Z;M669.7 106.7L679.6 107.8L678.0 114.4L668.1 113.4Z;M669.7 103.2L679.6 104.2L678.0 110.8L668.1 109.8Z"/></path>
+<path fill="#ced4d8" d="M666.1 117.7L676.0 118.8L676.0 123.1L666.1 122.1Z"><animate attributeName="d" dur="3.90s" calcMode="spline" keyTimes="0;0.744;1" keySplines="0 0 1 1;0.16 1 0.3 1" values="M666.1 122.1L676.0 123.1L676.0 123.1L666.1 122.1Z;M666.1 122.1L676.0 123.1L676.0 123.1L666.1 122.1Z;M666.1 117.7L676.0 118.8L676.0 123.1L666.1 122.1Z"/></path>
+<path fill="#e2e6e8" d="M677.5 112.1L676.0 118.8L676.0 123.1L677.5 116.5Z"><animate attributeName="d" dur="3.90s" calcMode="spline" keyTimes="0;0.744;1" keySplines="0 0 1 1;0.16 1 0.3 1" values="M677.5 116.5L676.0 123.1L676.0 123.1L677.5 116.5Z;M677.5 116.5L676.0 123.1L676.0 123.1L677.5 116.5Z;M677.5 112.1L676.0 118.8L676.0 123.1L677.5 116.5Z"/></path>
+<path fill="#abb4bc" d="M667.6 111.1L677.5 112.1L676.0 118.8L666.1 117.7Z"><animate attributeName="d" dur="3.90s" calcMode="spline" keyTimes="0;0.744;1" keySplines="0 0 1 1;0.16 1 0.3 1" values="M667.6 115.5L677.5 116.5L676.0 123.1L666.1 122.1Z;M667.6 115.5L677.5 116.5L676.0 123.1L666.1 122.1Z;M667.6 111.1L677.5 112.1L676.0 118.8L666.1 117.7Z"/></path>
 </g>
 </svg>
